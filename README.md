@@ -1,3 +1,20 @@
+# Credit Card Fraud System
+
+## Overview
+Exploratory Data Analysis on the Titanic dataset using Python Pandas, Matplotlib, Seaborn.
+
+## Tools Used
+- Python
+- Pandas
+- Jupyter Notebook
+- Seaborn
+- Matplotlib
+
+## Dataset
+From Kaggle - Credit Card Fraud System
+
+
+
 ## Key Findings
 
 - The dataset is highly imbalanced: only ~0.17% of transactions are fraudulent (492 out of ~283,700 after removing duplicates).
